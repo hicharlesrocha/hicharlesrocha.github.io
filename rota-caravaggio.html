@@ -162,7 +162,7 @@ tailwind.config = {
       <div class="lg:col-span-8 glass-dark rounded-[28px] p-3 sm:p-4">
         <div class="flex items-center justify-between px-2 pb-3 text-[11px] uppercase tracking-[.2em] text-cream/70">
           <span class="flex items-center gap-2"><i data-lucide="timer" class="w-3.5 h-3.5 text-amber"></i>Contagem para o embarque</span>
-          <span class="hidden sm:inline">12/12/2026 • 08:00:00 (Brasília)</span>
+          <span class="hidden sm:inline">12/12/2026 • 07:00:00 (Brasília)</span>
         </div>
         <div id="cd" class="cd-group grid grid-cols-4 gap-2 sm:gap-3">
           <div class="glass rounded-2xl py-4 sm:py-5 text-center"><div class="tick font-serif text-4xl sm:text-6xl num leading-none" data-u="d">000</div><div class="mt-2 text-[10px] sm:text-[11px] tracking-[.22em] uppercase text-cream/65">Dias</div></div>
@@ -180,7 +180,7 @@ tailwind.config = {
           </div>
           <div>
             <div class="font-serif text-5xl leading-none num">Sáb, 12.12</div>
-            <div class="text-[12.5px] font-medium mt-1 opacity-80">Saída 08h00 • Jardim da Penha, Vitória/ES</div>
+            <div class="text-[12.5px] font-medium mt-1 opacity-80">Saída 07h00 • Jardim da Penha, Vitória/ES</div>
           </div>
         </a>
         <a href="#roteiro" class="glass rounded-full px-5 py-3 text-[13px] flex items-center justify-between hover:bg-cream/10 transition">Ver o roteiro completo <i data-lucide="arrow-down" class="w-4 h-4"></i></a>
@@ -550,7 +550,7 @@ tailwind.config = {
     <div class="text-center max-w-3xl mx-auto reveal">
       <div class="inline-flex items-center gap-3 text-[11px] tracking-[.24em] uppercase text-terra font-bold"><span class="w-8 h-px bg-terra"></span>05 • Contagem Regressiva<span class="w-8 h-px bg-terra"></span></div>
       <h2 class="font-serif text-5xl sm:text-7xl leading-[.92] mt-5">Falta pouco para <em class="text-terra">subir a serra.</em></h2>
-      <p class="mt-5 text-forest/65 text-[15px]">Sábado, 12 de Dezembro de 2026, às 08:00:00 (horário de Brasília)</p>
+      <p class="mt-5 text-forest/65 text-[15px]">Sábado, 12 de Dezembro de 2026, às 07:00:00 (horário de Brasília)</p>
     </div>
 
     <div class="mt-12 reveal relative rounded-[34px] p-[2px] bg-gradient-to-br from-amber via-terra to-amber">
@@ -629,8 +629,8 @@ tailwind.config = {
 (function(){
   if (window.lucide) lucide.createIcons();
 
-  /* ---------- Countdown: 12/12/2026 08:00:00 BRT (UTC-3) ---------- */
-  const target = Date.parse('2026-12-12T08:00:00-03:00');
+  /* ---------- Countdown: 12/12/2026 07:00:00 BRT (UTC-3) ---------- */
+  const target = Date.parse('2026-12-12T07:00:00-03:00');
   const start = Date.parse('2026-11-16T00:00:00-03:00');
   const units = [...document.querySelectorAll('[data-u]')];
   const bar = document.getElementById('cdBar'), barTxt = document.getElementById('cdBarTxt');
